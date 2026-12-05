@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income prediction model | Sakshi Joshi</title>
+<meta name="description" content="An artificial neural network that predicts annual salaries for data, AI and analytics jobs from role, experience, work setting and country. Built with Python on {{RECORDS}} Kaggle salary records and GDP figures scraped from Wikipedia.">
+<meta name="author" content="Sakshi Joshi">
+<meta name="theme-color" content="#f6f2ea">
+<script>
+  try {
+    var savedTheme = localStorage.getItem('sj-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.setAttribute('data-theme', savedTheme);
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f2ea;
+  --surface: #fffdf9;
+  --text: #16282d;
+  --muted: #55646a;
+  --line: rgba(22, 40, 45, .16);
+  --accent: #f3b33d;
+  --accent-ink: #8a4f00;
+  --on-accent: #16282d;
+  --chip: rgba(22, 40, 45, .07);
+  --font-display: "Young Serif", Georgia, serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap: 72rem;
+  --gutter: clamp(1.1rem, 4vw, 2.5rem);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c2226; --surface: #12303a; --text: #eef3ee; --muted: #a3bcb8;
+    --line: rgba(238, 243, 238, .16); --accent: #f3b33d; --accent-ink: #f3b33d; --on-accent: #10282c;
+    --chip: rgba(238, 243, 238, .08);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0c2226; --surface: #12303a; --text: #eef3ee; --muted: #a3bcb8;
+  --line: rgba(238, 243, 238, .16); --accent: #f3b33d; --accent-ink: #f3b33d; --on-accent: #10282c;
+  --chip: rgba(238, 243, 238, .08);
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-body);
+  font-size: 1.0625rem; line-height: 1.6; transition: background-color .4s ease, color .4s ease;
+}
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.12; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+ul, dl, dd { margin: 0; padding: 0; }
+:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: 100%; max-width: var(--wrap); margin-inline: auto; padding-inline: var(--gutter); }
+.skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--on-accent); padding: .6rem 1rem; z-index: 50; }
+.skip:focus { left: var(--gutter); top: .5rem; }
+
+/* header: the portfolio's own */
+.site-header {
+  position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+}
+.site-header .wrap { display: flex; align-items: center; gap: 1rem; min-height: 4.25rem; }
+.brand { font-family: var(--font-display); font-size: 1.3rem; text-decoration: none; margin-right: auto; white-space: nowrap; }
+.brand span { color: var(--accent-ink); }
+.head-link { font-size: 1rem; font-weight: 500; color: var(--muted); text-decoration: none; padding: .45rem .7rem; border-radius: 999px; }
+.head-link:hover { color: var(--text); background: var(--chip); }
+.head-cta {
+  font-size: 1rem; font-weight: 600; text-decoration: none; white-space: nowrap; padding: .5rem 1rem;
+  border-radius: 999px; border: 1.5px solid var(--text); transition: background-color .25s ease, color .25s ease;
+}
+.head-cta:hover { background: var(--text); color: var(--bg); }
+.icon-btn {
+  display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%;
+  background: none; border: 1px solid var(--line); color: var(--text); cursor: pointer;
+}
+.icon-btn:hover { border-color: var(--text); }
+.icon-btn svg { width: 1.15rem; height: 1.15rem; }
+.icon-moon { display: none; }
+:root[data-theme="light"] .icon-sun { display: none; }
+:root[data-theme="light"] .icon-moon { display: block; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .icon-sun { display: none; }
+  :root:not([data-theme="dark"]) .icon-moon { display: block; }
+}
+@media (max-width: 640px) { .head-link { display: none; } .head-cta { padding: .45rem .8rem; } }
+
+/* intro */
+.intro { padding-block: clamp(2.75rem, 7vw, 5rem) clamp(1.75rem, 4vw, 2.5rem); }
+.intro h1 { font-size: clamp(2.35rem, 5vw, 3.75rem); letter-spacing: -.015em; max-width: 16ch; }
+.lede { margin-top: 1.25rem; font-size: 1.125rem; color: var(--muted); max-width: 44rem; }
+.facts { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1.25rem 3rem; }
+.facts div { border-top: 1px solid var(--line); padding-top: .7rem; min-width: 11rem; }
+.facts dt { font-size: 1rem; color: var(--muted); }
+.facts dd { margin-top: .15rem; font-size: 1.25rem; font-weight: 600; }
+
+/* predictor */
+.predictor {
+  display: grid; grid-template-columns: minmax(0, 21rem) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 1.25rem;
+  padding: clamp(1.25rem, 3.5vw, 2.5rem);
+}
+.predictor h2 { font-size: 1.75rem; margin-bottom: 1.25rem; }
+.field { display: block; margin-bottom: 1.15rem; border: 0; padding: 0; min-width: 0; }
+.field > span, .field legend { display: block; font-size: 1rem; font-weight: 600; margin-bottom: .45rem; padding: 0; }
+select {
+  width: 100%; font: 500 1rem/1.3 var(--font-body); color: var(--text); background: var(--bg);
+  border: 1px solid var(--line); border-radius: .7rem; padding: .7rem 2.4rem .7rem .85rem; appearance: none; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 1.15rem) 1.15rem, calc(100% - .8rem) 1.15rem; background-size: .35rem .35rem; background-repeat: no-repeat;
+}
+select:hover { border-color: var(--muted); }
+.pills { display: flex; flex-wrap: wrap; gap: .4rem; }
+.pills label { position: relative; }
+.pills input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.pills span {
+  display: inline-block; font-size: 1rem; font-weight: 500; padding: .5rem .9rem; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--muted); transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.pills label:hover span { border-color: var(--muted); color: var(--text); }
+.pills input:checked + span { background: var(--text); border-color: var(--text); color: var(--bg); }
+.pills input:focus-visible + span { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+.result { min-width: 0; }
+.result-label { font-size: 1rem; font-weight: 600; color: var(--muted); }
+.hero-figure {
+  font-family: var(--font-body); font-weight: 600; font-size: clamp(3rem, 7vw, 4.5rem); line-height: 1.05;
+  letter-spacing: -.02em; font-variant-numeric: proportional-nums lining-nums; margin-top: .3rem;
+}
+.range { margin-top: .6rem; font-size: 1.125rem; }
+.range strong { font-weight: 600; }
+.note { margin-top: .5rem; color: var(--muted); max-width: 38rem; }
+.mini { margin: 1.5rem 0 0; }
+.mini figcaption, .card figcaption { font-size: 1rem; color: var(--muted); margin-top: .35rem; }
+
+/* sections and cards */
+.section { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.section + .section { border-top: 1px solid var(--line); }
+.section h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); }
+.section-lede { margin-top: .9rem; color: var(--muted); max-width: 46rem; font-size: 1.125rem; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 1.25rem; padding: clamp(1rem, 2.5vw, 1.6rem); margin: 0; min-width: 0; }
+.card.wide { margin-top: 1.25rem; }
+.grid-2 + .card.wide, .card.wide.first { margin-top: 2rem; }
+.card h3 { font-family: var(--font-body); font-size: 1.125rem; font-weight: 700; line-height: 1.35; }
+.card .sub { font-size: 1rem; color: var(--muted); margin-top: .25rem; }
+.chart { width: 100%; margin-top: .75rem; }
+.callout { margin-top: 1.25rem; border-left: 3px solid var(--accent); padding: .2rem 0 .2rem 1.1rem; max-width: 46rem; }
+.callout p + p { margin-top: .5rem; }
+
+/* table views: every chart's numbers, readable without hovering */
+details.table-view { margin-top: .9rem; }
+details.table-view summary { cursor: pointer; font-size: 1rem; font-weight: 600; color: var(--accent-ink); width: fit-content; }
+.table-scroll { overflow-x: auto; margin-top: .6rem; }
+table { border-collapse: collapse; width: 100%; font-size: 1rem; font-variant-numeric: tabular-nums lining-nums; }
+th, td { text-align: left; padding: .45rem .75rem .45rem 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 600; }
+td.num, th.num { text-align: right; }
+
+/* method */
+.method-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 3rem; margin-top: 2rem; }
+.method-grid h3 { font-family: var(--font-body); font-size: 1.125rem; font-weight: 700; margin-bottom: .4rem; }
+.method-grid p, .method-grid li { color: var(--muted); }
+.method-grid ul { padding-left: 1.1rem; }
+.method-grid li + li { margin-top: .35rem; }
+.links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; font: 600 1rem/1 var(--font-body);
+  padding: .9rem 1.4rem; border-radius: 999px; border: 1.5px solid var(--text); transition: background-color .25s ease, color .25s ease;
+}
+.btn:hover { background: var(--text); color: var(--bg); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { background: var(--text); border-color: var(--text); color: var(--bg); }
+footer { border-top: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: 1rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; }
+footer a { color: var(--text); }
+.foot-links { display: flex; gap: 1.25rem; }
+
+@media (max-width: 900px) {
+  .predictor, .grid-2, .method-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="https://jossak309.github.io/">Sakshi Joshi<span>.</span></a>
+    <a class="head-link" href="https://jossak309.github.io/#projects">Portfolio</a>
+    <a class="head-cta" href="{{REPO_URL}}">Code on GitHub</a>
+    <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="intro wrap">
+    <h1>What does a data job pay?</h1>
+    <p class="lede">An artificial neural network, trained on {{RECORDS}} salaries for data, AI and analytics jobs, predicts annual pay from the job, experience level, work setting and country.</p>
+    <dl class="facts">
+      <div><dt>Salary records used</dt><dd>{{RECORDS}}</dd></div>
+      <div><dt>Countries</dt><dd>{{COUNTRIES}}</dd></div>
+      <div><dt>Typical error (median)</dt><dd>{{MEDIAN_ERROR}}</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap" aria-labelledby="predict-title">
+    <div class="predictor">
+      <form id="controls" onsubmit="return false">
+        <h2 id="predict-title">Estimate a salary</h2>
+        <label class="field"><span>Job family</span><select id="in-family"></select></label>
+        <fieldset class="field"><legend>Experience</legend><div class="pills" id="in-experience"></div></fieldset>
+        <label class="field"><span>Country</span><select id="in-country"></select></label>
+        <fieldset class="field"><legend>Work setting</legend><div class="pills" id="in-setting"></div></fieldset>
+        <fieldset class="field"><legend>Company size</legend><div class="pills" id="in-size"></div></fieldset>
+      </form>
+      <div class="result">
+        <div aria-live="polite">
+          <p class="result-label">Predicted annual salary, US dollars ({{PREDICT_YEAR}})</p>
+          <p class="hero-figure" id="out-salary">&nbsp;</p>
+          <p class="range" id="out-range">&nbsp;</p>
+          <p class="note" id="out-note">&nbsp;</p>
+        </div>
+        <figure class="mini">
+          <div id="chart-you" class="chart" role="img" aria-label="Predicted salary for the same job at each experience level, with likely ranges"></div>
+          <figcaption>The same job at each experience level. Lines show the likely range.</figcaption>
+          <details class="table-view"><summary>Show the numbers</summary><div class="table-scroll"><table id="table-you"></table></div></details>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="accuracy">
+    <div class="wrap">
+      <h2>How well it predicts</h2>
+      <p class="section-lede">{{ACCURACY_LEDE}}</p>
+      <div class="grid-2">
+        <figure class="card">
+          <h3>Average error by model</h3>
+          <p class="sub">On {{TEST_ROWS}} test salaries the models never saw. Lower is better. The estimate above uses the ANN.</p>
+          <div id="chart-models" class="chart" role="img" aria-label="Average prediction error of each model on the test data"></div>
+          <details class="table-view"><summary>Show the numbers</summary><div class="table-scroll">{{TABLE_MODELS}}</div></details>
+        </figure>
+        <figure class="card">
+          <h3>Predicted against actual salary</h3>
+          <p class="sub">{{FIT_SUB}}</p>
+          <div id="chart-fit" class="chart" role="img" aria-label="Scatter of predicted against actual salaries on the test data"></div>
+          <details class="table-view"><summary>Show the numbers</summary><div class="table-scroll">{{TABLE_FIT}}</div></details>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="drivers">
+    <div class="wrap">
+      <h2>What drives pay</h2>
+      <p class="section-lede">{{DRIVERS_LEDE}}</p>
+      <figure class="card wide first">
+        <h3>What the ANN relies on</h3>
+        <p class="sub">How much accuracy (R² on the log scale) drops when one input is shuffled. Country and GDP per capita overlap, so each one's score understates their joint effect.</p>
+        <div id="chart-drivers" class="chart" role="img" aria-label="Permutation importance of each input"></div>
+        <details class="table-view"><summary>Show the numbers</summary><div class="table-scroll">{{TABLE_DRIVERS}}</div></details>
+      </figure>
+      <figure class="card wide">
+        <h3>The pay ladder in each job family</h3>
+        <p class="sub">Median salary by experience level, from {{RECORDS}} records. Levels with fewer than {{MIN_CELL}} records are left out.</p>
+        <div id="chart-ladder" class="chart" role="img" aria-label="Median salary by job family and experience level"></div>
+        <details class="table-view"><summary>Show the numbers</summary><div class="table-scroll">{{TABLE_LADDER}}</div></details>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="countries">
+    <div class="wrap">
+      <h2>Pay follows national income</h2>
+      <p class="section-lede">{{COUNTRIES_LEDE}}</p>
+      <figure class="card wide first">
+        <h3>Median salary against GDP per capita</h3>
+        <p class="sub">{{COUNTRIES_SUB}}</p>
+        <div id="chart-countries" class="chart" role="img" aria-label="Median salary by country against GDP per capita"></div>
+        <details class="table-view"><summary>Show the numbers</summary><div class="table-scroll">{{TABLE_COUNTRIES}}</div></details>
+      </figure>
+      <div class="callout">{{SCRAPE_CALLOUT}}</div>
+    </div>
+  </section>
+
+  <section class="section" id="method">
+    <div class="wrap">
+      <h2>Data and method</h2>
+      <div class="method-grid">
+        {{METHOD_HTML}}
+      </div>
+      <div class="links">
+        <a class="btn btn-primary" href="{{REPO_URL}}">Code and notebook on GitHub</a>
+        <a class="btn" href="https://jossak309.github.io/#projects">Back to portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Sakshi Joshi, {{BUILD_YEAR}}. Built with Python: pandas, scikit-learn, BeautifulSoup and Plotly.</span>
+    <nav class="foot-links" aria-label="Elsewhere"><a href="https://jossak309.github.io/">Portfolio</a><a href="{{REPO_URL}}">GitHub</a><a href="https://www.linkedin.com/in/sakshi-joshi-71915b205/">LinkedIn</a></nav>
+  </div>
+</footer>
+
+<script src="assets/plotly-basic-4.1.1.min.js"></script>
+<script id="dashboard-data" type="application/json">{{DATA_JSON}}</script>
+<script>
+(function () {
+  'use strict';
+  var DATA = JSON.parse(document.getElementById('dashboard-data').textContent);
+  var root = document.documentElement;
+
+  /* chart colours, validated for each theme's card surface */
+  var PALETTES = {
+    light: { data: '#00939c', emph: '#c37902', muted: '#b9b2a6', text: '#16282d', textMuted: '#55646a',
+             grid: 'rgba(22,40,45,0.09)', axis: 'rgba(22,40,45,0.28)', surface: '#fffdf9', line: 'rgba(22,40,45,0.16)',
+             ord0: '#47bfc5', ord1: '#0e9ca2', ord2: '#007a81', ord3: '#005a61' },
+    dark:  { data: '#18a7a1', emph: '#cd8817', muted: '#4f6b72', text: '#eef3ee', textMuted: '#a3bcb8',
+             grid: 'rgba(238,243,238,0.09)', axis: 'rgba(238,243,238,0.28)', surface: '#12303a', line: 'rgba(238,243,238,0.16)',
+             ord0: '#007b76', ord1: '#0e9a94', ord2: '#42bab3', ord3: '#67dad3' }
+  };
+  function theme() {
+    var set = root.getAttribute('data-theme');
+    if (set === 'light' || set === 'dark') return set;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  /* figures are designed in Python with colour roles ('@data', '@emph', ...); fill them in per theme */
+  function paint(value, pal) {
+    if (typeof value === 'string' && value.charAt(0) === '@') return pal[value.slice(1)] || value;
+    if (Array.isArray(value)) return value.map(function (v) { return paint(v, pal); });
+    if (value && typeof value === 'object') {
+      var out = {};
+      Object.keys(value).forEach(function (k) { out[k] = paint(value[k], pal); });
+      return out;
+    }
+    return value;
+  }
+  var CONFIG = { displayModeBar: false, responsive: true };
+  function draw(id, figure) {
+    var pal = PALETTES[theme()];
+    Plotly.react(id, paint(figure.data, pal), paint(figure.layout, pal), CONFIG);
+  }
+  function drawStatic() {
+    Object.keys(DATA.charts).forEach(function (id) { draw(id, DATA.charts[id]); });
+  }
+
+  /* ----- the predictor: the trained ANN, run in the browser ----- */
+  var M = DATA.model;
+  function encode(inputs) {
+    var x = [];
+    M.categorical_order.forEach(function (name) {
+      M.categorical[name].forEach(function (cat) { x.push(inputs[name] === cat ? 1 : 0); });
+    });
+    M.numeric.forEach(function (f) { x.push((inputs[f.name] - f.center) / f.scale); });
+    return x;
+  }
+  function forward(x) {
+    var h = x, last = M.weights.length - 1;
+    M.weights.forEach(function (W, k) {
+      var b = M.biases[k], out = new Array(b.length);
+      for (var j = 0; j < b.length; j++) {
+        var s = b[j];
+        for (var i = 0; i < h.length; i++) s += h[i] * W[i][j];
+        out[j] = k < last ? Math.max(0, s) : s;
+      }
+      h = out;
+    });
+    return h[0];
+  }
+  function predictLog(inputs) { return forward(encode(inputs)); }
+  window.__predictLog = predictLog; /* used by the build's accuracy check */
+
+  var P = DATA.predictor;
+  var countryByCode = {};
+  P.countries.forEach(function (c) { countryByCode[c.code] = c; });
+  function usd(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function usdShort(v) { return '$' + (Math.round(v / 1000)).toLocaleString('en-US') + 'k'; }
+
+  function fillSelect(id, options, selected) {
+    var el = document.getElementById(id);
+    options.forEach(function (o) {
+      var opt = document.createElement('option');
+      opt.value = o.value; opt.textContent = o.label;
+      if (o.value === selected) opt.selected = true;
+      el.appendChild(opt);
+    });
+  }
+  function fillPills(id, name, options, selected) {
+    var el = document.getElementById(id);
+    options.forEach(function (o) {
+      var label = document.createElement('label');
+      var input = document.createElement('input');
+      input.type = 'radio'; input.name = name; input.value = o; input.checked = o === selected;
+      var span = document.createElement('span'); span.textContent = o;
+      label.appendChild(input); label.appendChild(span); el.appendChild(label);
+    });
+  }
+  fillSelect('in-family', P.families.map(function (f) { return { value: f, label: f }; }), P.defaults.job_family);
+  fillSelect('in-country', P.countries.map(function (c) { return { value: c.code, label: c.name }; }), P.defaults.country);
+  fillPills('in-experience', 'experience', P.experience, P.defaults.experience);
+  fillPills('in-setting', 'setting', P.work_setting, P.defaults.work_setting);
+  fillPills('in-size', 'size', P.company_size, P.defaults.company_size);
+
+  function readInputs() {
+    var form = document.getElementById('controls');
+    var code = document.getElementById('in-country').value;
+    var c = countryByCode[code];
+    var level = form.querySelector('input[name="experience"]:checked').value;
+    return {
+      job_family: document.getElementById('in-family').value,
+      work_setting: form.querySelector('input[name="setting"]:checked').value,
+      company_size_label: form.querySelector('input[name="size"]:checked').value,
+      country_group: P.common_countries.indexOf(code) >= 0 ? code : 'Other',
+      experience_rank: M.experience_levels.indexOf(level),
+      log_gdp_per_capita: Math.log(c.gdp),
+      work_year: M.predict_year,
+      _level: level,
+      _country: c
+    };
+  }
+  var WITH_THE = ['Central African Republic', 'Czech Republic', 'Dominican Republic', 'Netherlands', 'Philippines',
+                  'United Arab Emirates', 'United Kingdom', 'United States'];
+  function place(name) { return WITH_THE.indexOf(name) >= 0 ? 'the ' + name : name; }
+  function countryNote(c) {
+    var gdp = usd(c.gdp), where = place(c.name);
+    if (c.records >= 100) return 'Based on the job, the level and ' + c.records.toLocaleString('en-US') + ' salary records from ' + where + '.';
+    if (c.records >= 10) return 'Only ' + c.records + ' records come from ' + where + ', so the estimate leans on its GDP per capita (' + gdp + ', scraped from Wikipedia).';
+    return 'Very few records come from ' + where + ' (' + c.records + '). Treat this as a rough estimate based mostly on its GDP per capita (' + gdp + ').';
+  }
+  function update() {
+    var inputs = readInputs();
+    var lo = Math.exp(M.interval_log.low), hi = Math.exp(M.interval_log.high);
+    var y = Math.exp(predictLog(inputs));
+    document.getElementById('out-salary').textContent = usd(y);
+    var range = document.getElementById('out-range');
+    range.textContent = '';
+    range.appendChild(document.createTextNode('Likely range '));
+    var strong = document.createElement('strong'); strong.textContent = usdShort(y * lo) + ' to ' + usdShort(y * hi);
+    range.appendChild(strong);
+    range.appendChild(document.createTextNode('. ' + P.range_note));
+    document.getElementById('out-note').textContent = countryNote(inputs._country);
+
+    var levels = M.experience_levels, preds = [], lows = [], highs = [];
+    levels.forEach(function (level, rank) {
+      var v = Math.exp(predictLog(Object.assign({}, inputs, { experience_rank: rank })));
+      preds.push(v); lows.push(v * lo); highs.push(v * hi);
+    });
+    var fig = JSON.parse(JSON.stringify(DATA.you_template));
+    fig.data[0].x = levels; fig.data[0].y = preds;
+    fig.data[0].error_y.array = highs.map(function (h, i) { return h - preds[i]; });
+    fig.data[0].error_y.arrayminus = lows.map(function (l, i) { return preds[i] - l; });
+    fig.data[0].marker.color = levels.map(function (l) { return l === inputs._level ? '@emph' : '@data'; });
+    fig.data[0].customdata = levels.map(function (l, i) { return [usd(lows[i]), usd(highs[i])]; });
+    draw('chart-you', fig);
+
+    var table = document.getElementById('table-you');
+    table.textContent = '';
+    var head = table.insertRow();
+    ['Experience', 'Predicted', 'Likely range'].forEach(function (t, i) {
+      var th = document.createElement('th'); th.textContent = t; if (i) th.className = 'num'; head.appendChild(th);
+    });
+    levels.forEach(function (level, i) {
+      var row = table.insertRow();
+      [level, usd(preds[i]), usd(lows[i]) + ' to ' + usd(highs[i])].forEach(function (t, j) {
+        var td = row.insertCell(); td.textContent = t; if (j) td.className = 'num';
+      });
+    });
+    DATA.you_last = fig;
+  }
+  document.getElementById('controls').addEventListener('change', update);
+
+  /* ----- theme toggle: shared with the portfolio through the same setting ----- */
+  document.getElementById('theme-btn').addEventListener('click', function () {
+    var next = theme() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('sj-theme', next); } catch (e) {}
+  });
+  new MutationObserver(function () { drawStatic(); if (DATA.you_last) draw('chart-you', DATA.you_last); })
+    .observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+    drawStatic(); if (DATA.you_last) draw('chart-you', DATA.you_last);
+  });
+
+  drawStatic();
+  update();
+})();
+</script>
+</body>
+</html>
