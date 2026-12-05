@@ -1,0 +1,222 @@
+country,iso2,gdp_per_capita_usd,figure_from,figure_year,imf,world_bank,un,source_url,scraped_on
+Monaco,MC,288002.0,World Bank,2024,,288002.0,288002.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Liechtenstein,LI,230417.0,IMF,2026,230417.0,220167.0,216392.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Luxembourg,LU,155733.0,IMF,2026,155733.0,147252.0,138596.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bermuda,BM,142250.0,World Bank,2024,,142250.0,136766.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Ireland,IE,127837.0,IMF,2026,127837.0,131593.0,109874.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Switzerland,CH,124478.0,IMF,2026,124478.0,114769.0,104973.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Norway,NO,115188.0,IMF,2026,115188.0,94594.0,86717.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Singapore,SG,109117.0,IMF,2026,109117.0,98814.0,93853.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Iceland,IS,107464.0,IMF,2026,107464.0,98324.0,84450.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Cayman Islands,KY,104293.0,World Bank,2024,,104293.0,102833.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+United States,US,95212.0,IMF,2026,95212.0,90027.0,84817.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Isle of Man,IM,90015.0,World Bank,2023,,90015.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Denmark,DK,82713.0,IMF,2026,82713.0,76970.0,71021.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Netherlands,NL,78535.0,IMF,2026,78535.0,73684.0,66649.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Macau,MO,77049.0,IMF,2026,77049.0,75902.0,68680.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Australia,AU,75172.0,IMF,2026,75172.0,65130.0,68528.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Channel Islands,,74586.0,World Bank,2023,,74586.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Faroe Islands,FO,74175.0,World Bank,2024,,74175.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Israel,IL,72441.0,IMF,2026,72441.0,60337.0,57770.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+San Marino,SM,70662.0,IMF,2026,70662.0,59871.0,58917.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Sweden,SE,69244.0,IMF,2026,69244.0,63133.0,57028.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Austria,AT,67020.0,IMF,2026,67020.0,62930.0,58634.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Germany,DE,65699.0,IMF,2026,65699.0,60496.0,55113.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Belgium,BE,64773.0,IMF,2026,64773.0,60750.0,56613.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Qatar,QA,63634.0,IMF,2026,63634.0,72525.0,71894.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Greenland,GL,58499.0,World Bank,2023,,58499.0,62078.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+United Kingdom,GB,61108.0,IMF,2026,61108.0,57602.0,53313.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Hong Kong,HK,60322.0,IMF,2026,60322.0,56983.0,54871.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Finland,FI,60156.0,IMF,2026,60156.0,56149.0,53174.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Canada,CA,60105.0,IMF,2026,60105.0,55698.0,57120.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+United Arab Emirates,AE,57109.0,IMF,2026,57109.0,50274.0,50088.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Andorra,AD,53988.0,IMF,2026,53988.0,54292.0,49304.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Malta,MT,52149.0,IMF,2026,52149.0,47907.0,46386.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+France,FR,51448.0,IMF,2026,51448.0,48986.0,45950.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+New Zealand,NZ,51043.0,IMF,2026,51043.0,49591.0,49889.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Italy,IT,45886.0,IMF,2026,45886.0,43309.0,40112.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Cyprus,CY,44477.0,IMF,2026,44477.0,41783.0,40476.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+U.S. Virgin Islands,VI,44321.0,World Bank,2022,,44321.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Taiwan,TW,43951.0,IMF,2026,43951.0,,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bahamas,BS,43858.0,IMF,2026,43858.0,39455.0,39455.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+South Korea,KR,43512.0,IMF,2026,43512.0,36227.0,36262.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Sint Maarten (Dutch part),SX,42978.0,World Bank,2025,,42978.0,38515.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Aruba,AW,42934.0,IMF,2026,42934.0,38591.0,38791.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Puerto Rico,PR,41851.0,IMF,2026,41851.0,40620.0,38814.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Guam,GU,41833.0,World Bank,2022,,41833.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Spain,ES,41756.0,IMF,2026,41756.0,38627.0,35958.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Slovenia,SI,41631.0,IMF,2026,41631.0,37376.0,34212.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Brunei,BN,40613.0,IMF,2026,40613.0,32235.0,33418.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Czech Republic,CZ,39614.0,IMF,2026,39614.0,35917.0,32139.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+British Virgin Islands,VG,38627.0,United Nations,2023–24,,,38627.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Guyana,GY,38572.0,IMF,2026,38572.0,32414.0,29670.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Turks and Caicos Islands,TC,37507.0,World Bank,2024,,37507.0,37760.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Estonia,EE,37310.0,IMF,2026,37310.0,34418.0,31434.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Saudi Arabia,SA,36577.0,IMF,2026,36577.0,34537.0,36927.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Lithuania,LT,36135.0,IMF,2026,36135.0,32959.0,29684.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Japan,JP,35399.0,IMF,2026,35399.0,35951.0,32534.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Portugal,PT,34815.0,IMF,2026,34815.0,32082.0,30049.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Anguilla,AI,31269.0,United Nations,2023–24,,,31269.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Poland,PL,31186.0,IMF,2026,31186.0,28420.0,23734.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Slovakia,SK,30884.0,IMF,2026,30884.0,28544.0,25746.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Cook Islands,CK,30161.0,United Nations,2023–24,,,30161.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Croatia,HR,29860.0,IMF,2026,29860.0,27104.0,23911.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Greece,GR,29413.0,IMF,2026,29413.0,26948.0,25592.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+New Caledonia,NC,29213.0,World Bank,2024,,29213.0,34981.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Kuwait,KW,28928.0,IMF,2026,28928.0,32312.0,32471.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Latvia,LV,28630.0,IMF,2026,28630.0,26312.0,23337.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Barbados,BB,28245.0,IMF,2026,28245.0,28365.0,26897.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bahrain,BH,28147.0,IMF,2026,28147.0,30597.0,29314.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Hungary,HU,27884.0,IMF,2026,27884.0,25908.0,23037.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Uruguay,UY,27339.0,IMF,2026,27339.0,25216.0,23907.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Romania,RO,24742.0,IMF,2026,24742.0,22538.0,20130.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Northern Mariana Islands,MP,23786.0,World Bank,2022,,23786.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Cuba,CU,9605.0,World Bank,2020,,9605.0,22957.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Curaçao,CW,22833.0,World Bank,2024,,22833.0,19200.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Antigua and Barbuda,AG,22504.0,IMF,2026,22504.0,24819.0,23060.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+French Polynesia,PF,22440.0,World Bank,2024,,22440.0,22438.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Oman,OM,22425.0,IMF,2026,22425.0,19947.0,20825.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bulgaria,BG,22300.0,IMF,2026,22300.0,20328.0,16773.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Saint Kitts and Nevis,KN,22237.0,IMF,2026,22237.0,22771.0,23916.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Saint Martin (French part),MF,21668.0,World Bank,2021,,21668.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Palau,PW,21308.0,IMF,2026,21308.0,19532.0,17513.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Costa Rica,CR,21282.0,IMF,2026,21282.0,19970.0,18587.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Turkey,TR,21079.0,IMF,2026,21079.0,18599.0,15127.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Panama,PA,20877.0,IMF,2026,20877.0,19790.0,19103.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Chile,CL,19962.0,IMF,2026,19962.0,17995.0,16710.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Russia,RU,19953.0,IMF,2026,19953.0,17547.0,15007.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Maldives,MV,19507.0,IMF,2026,19507.0,14615.0,13379.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Kazakhstan,KZ,19311.0,IMF,2026,19311.0,14692.0,14155.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Seychelles,SC,19157.0,IMF,2026,19157.0,19449.0,16576.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Trinidad and Tobago,TT,18603.0,IMF,2026,18603.0,18967.0,17001.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Montserrat,MS,18451.0,United Nations,2023–24,,,18451.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+American Samoa,AS,18018.0,World Bank,2022,,18018.0,,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Serbia,RS,17126.0,IMF,2026,17126.0,15262.0,13223.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Montenegro,ME,16211.0,IMF,2026,16211.0,14817.0,12959.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Mexico,MX,16191.0,IMF,2026,16191.0,13889.0,14158.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Nauru,NR,16076.0,IMF,2026,16076.0,14640.0,15645.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Argentina,AR,16021.0,IMF,2026,16021.0,14898.0,13970.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Malaysia,MY,15981.0,IMF,2026,15981.0,13125.0,11867.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+China,CN,15371.0,IMF,2026,15371.0,13862.0,13206.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Saint Lucia,LC,15091.0,IMF,2026,15091.0,14746.0,14323.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Albania,AL,13968.0,IMF,2026,13968.0,12998.0,9685.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Mauritius,MU,13671.0,IMF,2026,13671.0,12991.0,11763.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Grenada,GD,13298.0,IMF,2026,13298.0,12107.0,11705.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Dominican Republic,DO,13245.0,IMF,2026,13245.0,11059.0,10876.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Brazil,BR,12397.0,IMF,2026,12397.0,10713.0,10311.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Turkmenistan,TM,12291.0,IMF,2026,12291.0,6540.0,9161.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Belarus,BY,11962.0,IMF,2026,11962.0,10279.0,8387.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+North Macedonia,MK,11762.0,IMF,2026,11762.0,10490.0,9299.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Peru,PE,11498.0,IMF,2026,11498.0,9684.0,8456.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Saint Vincent and the Grenadines,VC,11405.0,IMF,2026,11405.0,12562.0,11294.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Georgia,GE,11234.0,IMF,2026,11234.0,9692.0,8980.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Gabon,GA,11034.0,IMF,2026,11034.0,8263.0,8219.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bosnia and Herzegovina,BA,10845.0,IMF,2026,10845.0,10382.0,9632.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Colombia,CO,10726.0,IMF,2026,10726.0,8562.0,7914.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Armenia,AM,10663.0,IMF,2026,10663.0,9474.0,8728.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Dominica,DM,10428.0,IMF,2026,10428.0,10989.0,10405.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Paraguay,PY,9907.0,IMF,2026,9907.0,7027.0,6457.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Moldova,MD,9497.0,IMF,2026,9497.0,8622.0,5997.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Marshall Islands,MH,9085.0,IMF,2026,9085.0,8489.0,7491.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Suriname,SR,8965.0,IMF,2026,8965.0,7070.0,6990.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Kosovo,XK,8902.0,IMF,2026,8902.0,7899.0,6621.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Jamaica,JM,8674.0,IMF,2026,8674.0,8003.0,7754.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Mongolia,MN,8570.0,IMF,2026,8570.0,7108.0,6786.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Botswana,BW,8563.0,IMF,2026,8563.0,7778.0,7695.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Azerbaijan,AZ,8497.0,IMF,2026,8497.0,7411.0,7190.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Equatorial Guinea,GQ,8484.0,IMF,2026,8484.0,6615.0,6493.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Thailand,TH,8372.0,IMF,2026,8372.0,8057.0,7347.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Tuvalu,TV,8367.0,IMF,2026,8367.0,6345.0,5851.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Belize,BZ,8078.0,IMF,2026,8078.0,7866.0,7681.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+South Africa,ZA,7659.0,IMF,2026,7659.0,6598.0,6267.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Ecuador,EC,7575.0,IMF,2026,7575.0,7125.0,6875.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Libya,LY,7557.0,IMF,2026,7557.0,6449.0,6569.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Tonga,TO,7343.0,IMF,2026,7343.0,6547.0,6218.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Ukraine,UA,7075.0,IMF,2026,7075.0,5866.0,5038.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Fiji,FJ,7034.0,IMF,2026,7034.0,6642.0,6426.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Federated States of Micronesia,FM,7010.0,IMF,2026,7010.0,4414.0,5058.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Guatemala,GT,6980.0,IMF,2026,6980.0,6598.0,6150.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Algeria,DZ,6910.0,IMF,2026,6910.0,6051.0,5703.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Cape Verde,CV,6556.0,IMF,2026,6556.0,5797.0,5273.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Lebanon,LB,6443.0,IMF,2025,6443.0,4473.0,6543.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Samoa,WS,6303.0,IMF,2026,6303.0,5873.0,5749.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+El Salvador,SV,6124.0,IMF,2026,6124.0,5767.0,5580.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Namibia,NA,5742.0,IMF,2026,5742.0,4876.0,4413.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Jordan,JO,5598.0,IMF,2026,5598.0,5348.0,4618.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Vietnam,VN,5260.0,IMF,2026,5260.0,5066.0,4717.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Iraq,IQ,5258.0,IMF,2026,5258.0,5410.0,6074.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Indonesia,ID,5153.0,IMF,2026,5153.0,5060.0,4925.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Morocco,MA,5141.0,IMF,2026,5141.0,4673.0,4217.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Sri Lanka,LK,5062.0,IMF,2026,5062.0,5002.0,4273.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Tunisia,TN,5053.0,IMF,2026,5053.0,4657.0,4357.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bhutan,BT,4933.0,IMF,2026,4933.0,4493.0,4228.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Eswatini,SZ,4775.0,IMF,2026,4775.0,4108.0,3981.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+São Tomé and Príncipe,ST,4582.0,IMF,2026,4582.0,4084.0,3517.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Uzbekistan,UZ,4575.0,IMF,2026,4575.0,3968.0,3162.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Djibouti,DJ,4556.0,IMF,2026,4556.0,3906.0,3553.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Philippines,PH,4360.0,IMF,2026,4360.0,4171.0,3985.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Venezuela,VE,4355.0,IMF,2026,4355.0,3495.0,5298.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Vanuatu,VU,4052.0,IMF,2026,4052.0,4039.0,3332.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bolivia,BO,4051.0,IMF,2026,4051.0,5148.0,3756.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Egypt,EG,4024.0,IMF,2026,4024.0,3086.0,2634.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Angola,AO,3876.0,IMF,2026,3876.0,3130.0,3092.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Nicaragua,NI,3732.0,IMF,2026,3732.0,3173.0,2848.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Zimbabwe,ZW,3718.0,IMF,2026,3718.0,3021.0,2748.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Honduras,HN,3663.0,IMF,2026,3663.0,3598.0,3426.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Kyrgyzstan,KG,3620.0,IMF,2026,3620.0,3081.0,2432.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Ghana,GH,3604.0,IMF,2026,3604.0,3257.0,2409.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Iran,IR,3548.0,IMF,2026,3548.0,3924.0,4894.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Papua New Guinea,PG,3419.0,IMF,2026,3419.0,3020.0,2986.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Ivory Coast,CI,3264.0,IMF,2026,3264.0,3050.0,2690.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Palestine,PS,2853.0,IMF,2024,2853.0,3171.0,3640.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Haiti,HT,3095.0,IMF,2026,3095.0,2694.0,1705.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Kiribati,KI,3058.0,IMF,2026,3058.0,2559.0,2178.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Mauritania,MR,3015.0,IMF,2026,3015.0,2198.0,2121.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Cambodia,KH,3001.0,IMF,2026,3001.0,2872.0,2603.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Bangladesh,BD,2887.0,IMF,2026,2887.0,2597.0,2464.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Congo,CG,2867.0,IMF,2026,2867.0,2515.0,2291.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Guinea,GN,2785.0,IMF,2026,2785.0,1877.0,1597.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Kenya,KE,2785.0,IMF,2026,2785.0,2363.0,1952.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+India,IN,2749.0,IMF,2026,2749.0,2703.0,2724.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Laos,LA,2331.0,IMF,2026,2331.0,2325.0,1958.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Solomon Islands,SB,2295.0,IMF,2026,2295.0,2086.0,2042.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Cameroon,CM,2115.0,IMF,2026,2115.0,1972.0,1737.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Senegal,SN,2054.0,IMF,2026,2054.0,1955.0,1682.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Tajikistan,TJ,2005.0,IMF,2026,2005.0,1637.0,1161.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Pakistan,PK,1935.0,IMF,2026,1935.0,1596.0,1212.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Zambia,ZM,1882.0,IMF,2026,1882.0,1318.0,1331.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Comoros,KM,1859.0,IMF,2026,1859.0,2056.0,1703.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Benin,BJ,1800.0,IMF,2026,1800.0,1658.0,1394.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Nigeria,NG,1594.0,IMF,2026,1594.0,1224.0,1646.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Nepal,NP,1540.0,IMF,2026,1540.0,1536.0,1363.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Timor-Leste,TL,1520.0,IMF,2026,1520.0,1341.0,1503.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Myanmar,MM,1507.0,IMF,2026,1507.0,1489.0,1147.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Togo,TG,1480.0,IMF,2026,1480.0,1384.0,997.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Uganda,UG,1453.0,IMF,2026,1453.0,1206.0,1049.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Guinea-Bissau,GW,1429.0,IMF,2026,1429.0,1124.0,855.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Zanzibar,,1374.0,United Nations,2023–24,,,1374.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Mali,ML,1343.0,IMF,2026,1343.0,1193.0,833.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Tanzania,TZ,1325.0,IMF,2026,1325.0,1319.0,1209.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Burkina Faso,BF,1316.0,IMF,2026,1316.0,1148.0,883.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Lesotho,LS,1298.0,IMF,2026,1298.0,1089.0,916.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Chad,TD,1295.0,IMF,2026,1295.0,1022.0,913.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Rwanda,RW,1291.0,IMF,2026,1291.0,1124.0,1010.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Syria,SY,1057.0,World Bank,2022,,1057.0,1230.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Ethiopia,ET,1111.0,IMF,2026,1111.0,933.0,1241.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+DR Congo,CD,1111.0,IMF,2026,1111.0,807.0,655.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Gambia,GM,1030.0,IMF,2026,1030.0,919.0,890.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Liberia,LR,976.0,IMF,2026,976.0,915.0,917.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Sierra Leone,SL,947.0,IMF,2026,947.0,846.0,758.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Central African Republic,CF,891.0,IMF,2026,891.0,556.0,496.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Somalia,SO,850.0,IMF,2026,850.0,661.0,597.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Niger,NE,740.0,IMF,2026,740.0,775.0,643.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Malawi,MW,740.0,IMF,2026,740.0,672.0,509.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Mozambique,MZ,673.0,IMF,2026,673.0,627.0,623.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Eritrea,ER,688.0,World Bank,2011,,688.0,656.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Madagascar,MG,649.0,IMF,2026,649.0,599.0,598.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+South Sudan,SS,642.0,IMF,2026,642.0,1080.0,403.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+North Korea,KP,640.0,United Nations,2023–24,,,640.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Sudan,SD,597.0,IMF,2026,597.0,1165.0,680.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Yemen,YE,567.0,IMF,2026,567.0,634.0,222.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Burundi,BI,510.0,IMF,2026,510.0,234.0,289.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
+Afghanistan,AF,448.0,IMF,2025,448.0,417.0,396.0,https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)_per_capita,2026-12-05
