@@ -1,0 +1,326 @@
+{
+  "cleaning": {
+    "raw_rows": 151445,
+    "after_dropping_duplicates": 71913,
+    "full_time_rows": 71163,
+    "gdp_countries": 219,
+    "gdp_center": 9.248963138074485,
+    "gdp_scale": 1.4645348012323445,
+    "rows_without_gdp": 1,
+    "countries_without_gdp": [
+      "JE"
+    ],
+    "final_rows": 71162,
+    "countries": 99,
+    "countries_grouped_as_other": 85,
+    "us_share": 0.8370338101795902
+  },
+  "rows": {
+    "train": 56929,
+    "test": 14233,
+    "total": 71162
+  },
+  "best_ann": {
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "alpha": 2.0,
+    "epochs": 50
+  },
+  "ann_grid": [
+    {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 1.0,
+      "cv_r2_log": 0.35274908724654974,
+      "inversions": 6,
+      "steps_checked": 29403,
+      "seconds": 13.2
+    },
+    {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 2.0,
+      "cv_r2_log": 0.34845224616620296,
+      "inversions": 0,
+      "steps_checked": 29403,
+      "seconds": 18.2
+    },
+    {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "alpha": 3.0,
+      "cv_r2_log": 0.3470190003561192,
+      "inversions": 0,
+      "steps_checked": 29403,
+      "seconds": 18.0
+    },
+    {
+      "hidden_layer_sizes": [
+        128,
+        64
+      ],
+      "alpha": 1.0,
+      "cv_r2_log": 0.35313596892495946,
+      "inversions": 2773,
+      "steps_checked": 29403,
+      "seconds": 20.1
+    },
+    {
+      "hidden_layer_sizes": [
+        128,
+        64
+      ],
+      "alpha": 2.0,
+      "cv_r2_log": 0.3470457672792374,
+      "inversions": 0,
+      "steps_checked": 29403,
+      "seconds": 28.0
+    },
+    {
+      "hidden_layer_sizes": [
+        128,
+        64
+      ],
+      "alpha": 3.0,
+      "cv_r2_log": 0.3446541322635793,
+      "inversions": 0,
+      "steps_checked": 29403,
+      "seconds": 28.2
+    }
+  ],
+  "comparison": [
+    {
+      "model": "Linear regression",
+      "cv": {
+        "r2_log": 0.3527441970715126,
+        "r2_usd": 0.21512902974649972,
+        "mae_usd": 47877.37135342471,
+        "median_abs_error_usd": 35961.78336464401,
+        "within_25pct": 0.4679337420295456
+      },
+      "test": {
+        "r2_log": 0.357415431667771,
+        "r2_usd": 0.22357366272635681,
+        "mae_usd": 47798.77660249855,
+        "median_abs_error_usd": 35613.62894564733,
+        "within_25pct": 0.46132227921028596
+      },
+      "inversions": 0,
+      "steps_checked": 29403,
+      "seconds": 0.7
+    },
+    {
+      "model": "Ridge regression",
+      "cv": {
+        "r2_log": 0.35275349118005483,
+        "r2_usd": 0.2150920060806446,
+        "mae_usd": 47877.00149782272,
+        "median_abs_error_usd": 35948.15921186753,
+        "within_25pct": 0.46791617628976445
+      },
+      "test": {
+        "r2_log": 0.35742341221508744,
+        "r2_usd": 0.22353194597974646,
+        "mae_usd": 47798.041402955954,
+        "median_abs_error_usd": 35617.383557007764,
+        "within_25pct": 0.46153305698025715
+      },
+      "inversions": 0,
+      "steps_checked": 29403,
+      "seconds": 1.5
+    },
+    {
+      "model": "Random forest",
+      "cv": {
+        "r2_log": 0.370604565306366,
+        "r2_usd": 0.2277717811347021,
+        "mae_usd": 47418.082468672976,
+        "median_abs_error_usd": 35629.70355776779,
+        "within_25pct": 0.472149519577017
+      },
+      "test": {
+        "r2_log": 0.3776748899459156,
+        "r2_usd": 0.23541486851120808,
+        "mae_usd": 47348.49877111052,
+        "median_abs_error_usd": 35301.39129038126,
+        "within_25pct": 0.4698236492657908
+      },
+      "inversions": 2420,
+      "steps_checked": 29403,
+      "seconds": 17.7
+    },
+    {
+      "model": "Gradient boosting",
+      "cv": {
+        "r2_log": 0.3720306673875944,
+        "r2_usd": 0.22805457495719006,
+        "mae_usd": 47379.49989645592,
+        "median_abs_error_usd": 35521.62608067643,
+        "within_25pct": 0.47297510934673015
+      },
+      "test": {
+        "r2_log": 0.3779754786622096,
+        "r2_usd": 0.23509768455588587,
+        "mae_usd": 47309.529745610445,
+        "median_abs_error_usd": 35225.782051873015,
+        "within_25pct": 0.4698236492657908
+      },
+      "inversions": 901,
+      "steps_checked": 29403,
+      "seconds": 10.0
+    },
+    {
+      "model": "ANN (neural network)",
+      "cv": {
+        "r2_log": 0.34697830219611414,
+        "r2_usd": 0.21574335358161034,
+        "mae_usd": 47929.53908769123,
+        "median_abs_error_usd": 36146.82645520638,
+        "within_25pct": 0.4657907217762476
+      },
+      "test": {
+        "r2_log": 0.35343712469658495,
+        "r2_usd": 0.2222888514809953,
+        "mae_usd": 47896.4549710213,
+        "median_abs_error_usd": 35804.864841171366,
+        "within_25pct": 0.4639921309632544
+      },
+      "inversions": 0,
+      "steps_checked": 29403,
+      "seconds": 25.2
+    }
+  ],
+  "ablation": [
+    {
+      "subset": "All test rows",
+      "rows": 14233,
+      "with_gdp": {
+        "r2_log": 0.35343712469658495,
+        "r2_usd": 0.2222888514809953,
+        "mae_usd": 47896.4549710213,
+        "median_abs_error_usd": 35804.864841171366,
+        "within_25pct": 0.4639921309632544
+      },
+      "without_gdp": {
+        "r2_log": 0.3483702292671689,
+        "r2_usd": 0.19908580848601087,
+        "mae_usd": 48139.364982539926,
+        "median_abs_error_usd": 35407.15745057515,
+        "within_25pct": 0.4598468348204876
+      }
+    },
+    {
+      "subset": "US and Canada",
+      "rows": 12862,
+      "with_gdp": {
+        "r2_log": 0.23638180798306108,
+        "r2_usd": 0.15945068839142473,
+        "mae_usd": 49568.57201842463,
+        "median_abs_error_usd": 37933.412868396765,
+        "within_25pct": 0.4677344114445654
+      },
+      "without_gdp": {
+        "r2_log": 0.22860650588073528,
+        "r2_usd": 0.13365027071439028,
+        "mae_usd": 49822.057865791285,
+        "median_abs_error_usd": 37568.81106141473,
+        "within_25pct": 0.4647799720105738
+      }
+    },
+    {
+      "subset": "Outside the US and Canada",
+      "rows": 1371,
+      "with_gdp": {
+        "r2_log": 0.27342892424426224,
+        "r2_usd": 0.16103308495262947,
+        "mae_usd": 32209.533407416897,
+        "median_abs_error_usd": 22034.895326223486,
+        "within_25pct": 0.4288840262582057
+      },
+      "without_gdp": {
+        "r2_log": 0.2788816460312096,
+        "r2_usd": 0.14688698096133146,
+        "mae_usd": 32353.22649648679,
+        "median_abs_error_usd": 21604.87431632157,
+        "within_25pct": 0.4135667396061269
+      }
+    },
+    {
+      "subset": "Countries grouped as Other",
+      "rows": 299,
+      "with_gdp": {
+        "r2_log": 0.13350431380668648,
+        "r2_usd": 0.06065002585253021,
+        "mae_usd": 35849.937591243885,
+        "median_abs_error_usd": 23680.055965180745,
+        "within_25pct": 0.36454849498327757
+      },
+      "without_gdp": {
+        "r2_log": 0.11427949721317354,
+        "r2_usd": -0.0027412968137723315,
+        "mae_usd": 38168.26672906053,
+        "median_abs_error_usd": 25250.681532571798,
+        "within_25pct": 0.29431438127090304
+      }
+    }
+  ],
+  "importance": [
+    {
+      "feature": "Job family",
+      "column": "job_family",
+      "mean": 0.15616768668606026,
+      "std": 0.004006673159998788
+    },
+    {
+      "feature": "Experience level",
+      "column": "experience_rank",
+      "mean": 0.1514525630994789,
+      "std": 0.001948956395835503
+    },
+    {
+      "feature": "Country (one-hot)",
+      "column": "country_group",
+      "mean": 0.10240969824176742,
+      "std": 0.0026613426792146126
+    },
+    {
+      "feature": "GDP per capita (scraped)",
+      "column": "gdp_scaled",
+      "mean": 0.06872186479129898,
+      "std": 0.0007217576550351483
+    },
+    {
+      "feature": "On-site, hybrid or remote",
+      "column": "work_setting",
+      "mean": 0.0030861767006318042,
+      "std": 0.0005027201938506408
+    },
+    {
+      "feature": "Company size",
+      "column": "company_size_label",
+      "mean": 0.0009694640727792691,
+      "std": 0.000385687988092057
+    },
+    {
+      "feature": "Year",
+      "column": "work_year",
+      "mean": 0.0002911664082274168,
+      "std": 0.0001815190618133009
+    }
+  ],
+  "interval": {
+    "low": -0.5239206868028248,
+    "high": 0.5128429302936133,
+    "low_factor": 0.5921941825588745,
+    "high_factor": 1.6700322377656214,
+    "test_coverage": 0.7981451556242535
+  }
+}
